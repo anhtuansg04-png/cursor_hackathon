@@ -1,0 +1,290 @@
+[
+  {
+    "id": "elad-moshe-05a90413",
+    "name": "Elad Moshe",
+    "city": "Israel",
+    "country_code": "IL",
+    "about": "As the Director of Engineering at Lemonade, I lead a tribe of 70 people who are building…",
+    "current_company": {
+      "link": "https://www.linkedin.com/company/lemonade-inc-?trk=public_profile_topcard-current-company",
+      "name": "Lemonade",
+      "company_id": "lemonade-inc-",
+      "location": null
+    },
+    "experience": [
+      {
+        "title": "Lemonade",
+        "description_html": null,
+        "company": "Lemonade",
+        "company_logo_url": "https://media.licdn.com/dms/image/v2/C4D0BAQHnPV8dBNy7ag/company-logo_100_100/company-logo_100_100/0/1630567737736/lemonade_inc__logo?e=2147483647&v=beta&t=DsVpz4nlgwSA4mOpgWH5w7cgLzJMtYtPAvocUw0B6CA"
+      },
+      {
+        "description_html": null,
+        "company_logo_url": "https://media.licdn.com/dms/image/v2/C4E0BAQFVMO6Xd9O1uw/company-logo_100_100/company-logo_100_100/0/1630604703380/bondsafety_logo?e=2147483647&v=beta&t=q95ynyiDqhqpJhKSrFvKC3eza9q21-WmXtFZgl2c80U"
+      },
+      {
+        "description_html": null,
+        "company_logo_url": "https://media.licdn.com/dms/image/v2/C560BAQF3d7LRovzg1w/company-logo_100_100/company-logo_100_100/0/1631403728748/capriza_logo?e=2147483647&v=beta&t=8QRIvPPCKbwf_Gqela9w_DUxn2U2sGc5roMwG-QCnks"
+      },
+      {
+        "description_html": null,
+        "duration": "2003 - 2008",
+        "company_logo_url": "https://media.licdn.com/dms/image/v2/D4D0BAQFY5c8wtAIu9A/company-logo_100_100/B4DZokZCzdIkAU-/0/1761547136738/hebrew_university_logo?e=2147483647&v=beta&t=ByadGNjuu2FdA8D0GIqPqFHBPvC67UKsrCvT8YZuQC0"
+      },
+      {
+        "subtitle": "-",
+        "description_html": null,
+        "duration": "1993 - 1997",
+        "company_logo_url": "https://static.licdn.com/aero-v1/sc/h/cs8pjfgyw96g44ln9r7tct85f"
+      }
+    ],
+    "url": "https://pk.linkedin.com/in/elad-moshe-05a90413",
+    "people_also_viewed": [
+      {
+        "profile_link": "https://il.linkedin.com/in/izik-orgad",
+        "name": "Izik Orgad",
+        "about": null,
+        "location": "Center District, Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/danageva",
+        "name": "Dana Geva",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/ron-schwartz-3b9a788",
+        "name": "Ron Schwartz",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/yaeer-master-33769b4",
+        "name": "Yaeer Master",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/inon-stelman",
+        "name": "Inon Stelman",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/yonatanm",
+        "name": "Yonatan Maman",
+        "about": null,
+        "location": "Zikhron Yaakov"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/sagivelmaleh",
+        "name": "Sagiv Elmaleh",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/alexey-levin-21127b37",
+        "name": "Alexey Levin",
+        "about": null,
+        "location": "Israel"
+      },
+      {
+        "profile_link": "https://www.linkedin.com/in/liran-keren-6a606171",
+        "name": "Liran Keren",
+        "about": null,
+        "location": "Greater Seattle Area"
+      },
+      {
+        "profile_link": "https://il.linkedin.com/in/schwartzamir",
+        "name": "Amir Schwartz",
+        "about": null,
+        "location": "Israel"
+      }
+    ],
+    "educations_details": "The Hebrew University",
+    "education": [
+      {
+        "title": "The Hebrew University",
+        "url": "https://il.linkedin.com/school/hebrew-university/",
+        "start_year": "2003",
+        "end_year": "2008",
+        "description": null,
+        "description_html": null,
+        "institute_logo_url": null
+      },
+      {
+        "start_year": "1993",
+        "end_year": "1997",
+        "description": null,
+        "description_html": null,
+        "institute_logo_url": null
+      }
+    ],
+    "avatar": "https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2",
+    "courses": [
+      {
+        "subtitle": "-",
+        "title": "Advanced JavaScript"
+      },
+      {
+        "subtitle": "-",
+        "title": "Advanced Linux"
+      },
+      {
+        "subtitle": "-",
+        "title": "Big Data"
+      },
+      {
+        "subtitle": "-",
+        "title": "Cross Cultural Virtual Teams"
+      },
+      {
+        "subtitle": "-",
+        "title": "Design Patterns"
+      },
+      {
+        "subtitle": "-",
+        "title": "Mobile Development"
+      }
+    ],
+    "followers": 2380,
+    "connections": 500,
+    "current_company_company_id": "lemonade-inc-",
+    "current_company_name": "Lemonade",
+    "projects": [
+      {
+        "title": "Created Capp-cache - a robust open source caching library without Service Workers",
+        "start_date": "May 2017",
+        "description": "Tiny library with zero external dependencies to persist resources (Javascript, css, etc.) for offline usage and optimal performance; supports all modern browsers, Safari included. Mobile optimized."
+      }
+    ],
+    "location": null,
+    "input_url": "https://www.linkedin.com/in/elad-moshe-05a90413/",
+    "linkedin_id": "elad-moshe",
+    "activity": [
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/jasmine-nouriel_lemonade-realtimedata-datainfrastructure-activity-7399729353565048835-ntci",
+        "title": "Excited to join 𝘽𝙪𝙞𝙡𝙩 𝙛𝙤𝙧 𝙎𝙘𝙖𝙡𝙚: 𝙍𝙚𝙖𝙡-𝙏𝙞𝙢𝙚 𝙎𝙮𝙨𝙩𝙚𝙢𝙨 𝙒𝙞𝙩𝙝𝙤𝙪𝙩 𝙇𝙞𝙢𝙞𝙩𝙨 meetup in Tel Aviv on Dec 8! I’ll be…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQEgUPfPoNC1gA/feedshare-shrink_1280/B4DZrEeof2JAAs-/0/1764232956781?e=2147483647&v=beta&t=ZJpIRgO37_EBlhLUokIxFiAQ-pt3X9edOl-dQ03P_5w",
+        "id": "7399729353565048835"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/shunit-kainy-17032633_last-thursday-the-technology-procurement-activity-7398110334458245120-YYC7",
+        "title": "Last Thursday, the Technology Procurement Israel Community took a massive leap forward by hosting the first-ever community hackathon! (We're 3.5…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQHI2uMLT5TpWA/feedshare-shrink_800/B4DZqteGUOGsAg-/0/1763846951286?e=2147483647&v=beta&t=qpEKZ_73hgSDRXTgINK_8EW3lPZFheeI2HrI4UKe7p0",
+        "id": "7398110334458245120"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/or-drucker-528513152_%D7%90%D7%99%D7%9A-%D7%90%D7%A0%D7%99-%D7%99%D7%95%D7%93%D7%A2-%D7%A9%D7%A2%D7%91%D7%A8%D7%95-%D7%97%D7%95%D7%93%D7%A9%D7%99%D7%99%D7%9D-%D7%9E%D7%A1%D7%99%D7%95%D7%9D-%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D-activity-7397181940111630337-Qb04",
+        "title": "איך אני יודע שעברו חודשיים מסיום המילואים שלי? כי מפטרים לי עוד חיילים. בסוף כל קו עוד אחד פוטר ועוד אחד, ועוד אחד. ברגע שנגמרו 60 הימים שבהם הם…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQE1NBwRiI9f2Q/feedshare-shrink_2048_1536/B4DZqdqSzKIgAw-/0/1763581702699?e=2147483647&v=beta&t=WwmAbEQbboJp6au1sJIPUmw8oGCFLLHHEFniKuA_6U8",
+        "id": "7397181940111630337"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/michael-elkabetz_codereview-githubactions-ai-activity-7399073355850493953-T7h5",
+        "title": "🚀 Automating Code Reviews with Code Agent Lately, several leading friends in the industry asked me for advice on how to automate the code review…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQFBBG8ZD5houg/feedshare-shrink_2048_1536/B4DZq7J_fNJEAw-/0/1764076553901?e=2147483647&v=beta&t=-tj_I0EF2Tvz_YWJPL7uLHEahW-hc2eNshQ9W14NhEg",
+        "id": "7399073355850493953"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/shai-slobodov-a88010a8_shai-wininger-shaiwininger-on-x-activity-7398263029559185408-cWOo",
+        "title": "קול קורא 📣 הזדמנות מעולה להצטרף ללמונייד, לקבוצה ולצוות שלי. אנחנו מגייסים מפתחים, אנשי מוצר ועוד הרבה תפקידים נוספים. הציוץ של שי הוא רק דוגמה…",
+        "img": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHAkxyeyUG9Kw/articleshare-shrink_800/B4DZqvmKu7HwAI-/0/1763882610224?e=2147483647&v=beta&t=r4IAIKKk-pvvd-sXjPUSaEzejgr8wiKtIVhwwc4JFx4",
+        "id": "7398263029559185408"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/samantahl_senior-backend-engineer-tel-aviv-il-activity-7396945981164126209-_UAL",
+        "title": "Hey you 👩🏻‍💻 I am hiring a passionate Senior Backend Engineer to work on the most beautiful platform team in Lemonade 🍋 Interested? Take a look:…",
+        "img": "https://media.licdn.com/dms/image/sync/v2/D4D27AQHhJ-xetwnj3A/articleshare-shrink_800/articleshare-shrink_800/0/1712085295577?e=2147483647&v=beta&t=zPjvIAiY9cyAghaPfBYEfEOkjczfMeFFrtnxTm_64Bs",
+        "id": "7396945981164126209"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/yaronfish_another-lemonade-quarter-where-the-lines-activity-7391813624089997312-KyTM",
+        "title": "Another Lemonade quarter where the lines go in the right direction! 🚀 30% IFP growth to ~$1.16B, 2.9M customers 💰 Gross profit up 113% YoY…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQHHidZcTfgNng/feedshare-shrink_1280/B4DZpT_UdeIEAs-/0/1762345700357?e=2147483647&v=beta&t=WVdkUVOSjp5K0Xs3DW4Fu5dRuG-wA21apGTMQHpFbXQ",
+        "id": "7391813624089997312"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/lemonade-inc-_what-a-packed-product-leaders-event-we-had-activity-7396183504713154560-Y8rm",
+        "title": "What a packed product leaders event we had last night! We walked through how our product org is getting us to profitability in 2026: 🔥 Accelerate…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQEFkCqADxXz3w/feedshare-shrink_800/B4DZqSFs3VKIAo-/0/1763387560267?e=2147483647&v=beta&t=7ZsuhXbd7emUtzykXohm5N6SixhEccf8m4boRdDxX4w",
+        "id": "7396183504713154560"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/adamlevi_%D7%90%D7%A0%D7%99-%D7%9C%D7%90-%D7%91%D7%98%D7%95%D7%97-%D7%A9%D7%90%D7%A0%D7%99-%D7%A9%D7%95%D7%9C%D7%98-%D7%91%D7%96%D7%94-%D7%99%D7%95%D7%AA%D7%A8-activity-7393970628107763712-bvdF",
+        "title": "אני לא בטוח שאני שולט בזה יותר🫠",
+        "img": "https://media.licdn.com/dms/image/v2/D4D05AQHGvpIOdL9uWQ/videocover-high/B4DZpypDAFJUCM-/0/1762859962639?e=2147483647&v=beta&t=Wahvik2Fe8u7FXGyFcDbNtK-8t4c4i9Da8zp7yjqGd0",
+        "id": "7393970628107763712"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/ofervugman_sbuhacks-activity-7393448782027182080-Azyc",
+        "title": "Got to spend the day judging at the #SBUHacks hackathon hosted by the Stony Brook Computing Society, and it was genuinely fun and inspiring. The…",
+        "img": "https://media.licdn.com/dms/image/v2/D4E22AQHT7-zMP6_Vhw/feedshare-shrink_800/B4EZprOdvsIQAg-/0/1762735551243?e=2147483647&v=beta&t=-02UEQX6B0Qcpa_efvr6CoBGRa29aMVl0QMQaFjfp-Q",
+        "id": "7393448782027182080"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/qunwei_i-see-all-these-amazing-things-happening-activity-7391875746476138496-z-rf",
+        "title": "I see all these amazing things happening at Lemonade all the time. But it’s nice that once a quarter we get to share with the world a more detailed…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQFEWTCy1pvXnQ/feedshare-shrink_800/B4DZpU30XEKQAk-/0/1762360510645?e=2147483647&v=beta&t=WsX92uI3qW_4XzUs8hgRuwxmTMSeuqNZ8W-Xx_ftVSU",
+        "id": "7391875746476138496"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/orierez_we-need-help-with-processing-our-payments-activity-7393997146007584768-MX_S",
+        "title": "We need help with processing our Payments and Payouts - it's becoming too big, and they keep growing and growing year over year! If you have: - A…",
+        "img": "https://media.licdn.com/dms/image/v2/D4E22AQH6nA8swpYKWg/feedshare-shrink_1280/B4EZpzBOOhGcAs-/0/1762866292086?e=2147483647&v=beta&t=6IYCokb6yVwd4aPeUHgiAwKRaeT3lVEHCSyFfvCSfds",
+        "id": "7393997146007584768"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/jasmine-nouriel_built-for-scale-real-time-systems-without-activity-7394279199781498880-QEkR",
+        "title": "How do you build infrastructure that scales fast and smart? On December 8th, I’ll be joining experts from Aerospike and Bigabid for an evening…",
+        "img": "https://media.licdn.com/dms/image/sync/v2/D4D27AQGkJRNm9Ba4wQ/articleshare-shrink_1280_800/B4DZpuBTonJEAQ-/0/1762782428090?e=2147483647&v=beta&t=CuBaI0851bhYG9ngHw5ndqBER42rnTVI5VvCCRwPEZ4",
+        "id": "7394279199781498880"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/ofir-ventura-0789bb12b_senior-data-infrastructure-engineer-tel-activity-7391783892145360897-8xKT",
+        "title": "We’re building Lemonade’s next-gen data platform: self-serve data to empower dozens of teams, AI-powered analytics, automated data reliability…",
+        "img": "https://media.licdn.com/dms/image/sync/v2/D4D27AQEAt4e_-qUzBQ/articleshare-shrink_800/articleshare-shrink_800/0/1732006352792?e=2147483647&v=beta&t=0lHErxxtQNGebctzIGkkTmCnGeJGyxsYICLaeJ1eB3c",
+        "id": "7391783892145360897"
+      },
+      {
+        "interaction": "Liked by Elad Moshe",
+        "link": "https://www.linkedin.com/posts/hadar-okashi_genai-transformation-community-activity-7393336489616678912-OKxR",
+        "title": "Last week’s GenAI Transformation Meetup was full of great discussions and shared challenges around GenAI 🙌 We shared part of our journey at…",
+        "img": "https://media.licdn.com/dms/image/v2/D4D22AQEIVwuKGz9hKQ/feedshare-shrink_800/B4DZppoWudH4Ak-/0/1762708779433?e=2147483647&v=beta&t=L9upJWQEZ99hCpTwUkUcwBeKZp5CCa-pbhipX4W1OBc",
+        "id": "7393336489616678912"
+      }
+    ],
+    "linkedin_num_id": "47036230",
+    "banner_image": "https://media.licdn.com/dms/image/v2/D4D16AQEeIKZwZs1cxw/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1737561172668?e=2147483647&v=beta&t=lsFuzrEUQnyZexj4vRnNpo-BRi7yoEJ16yWyN_pB_AY",
+    "honors_and_awards": null,
+    "similar_profiles": [],
+    "default_avatar": true,
+    "memorialized_account": false,
+    "bio_links": [
+      {
+        "title": "I'm hiring!",
+        "link": "https://grnh.se/4c4fb43f2us"
+      }
+    ],
+    "first_name": "Elad",
+    "last_name": "Moshe",
+    "timestamp": "2025-11-29T06:39:12.810Z",
+    "input": {
+      "url": "https://www.linkedin.com/in/elad-moshe-05a90413/"
+    }
+  }
+]
